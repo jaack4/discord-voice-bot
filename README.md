@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/icon.svg" width="72" height="72" alt="discord-voice-bot icon">
-
 # discord-voice-bot
 
 **A voice-activated Discord music bot for YouTube playback powered by local `whisper.cpp` recognition.**
